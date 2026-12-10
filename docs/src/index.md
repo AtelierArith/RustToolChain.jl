@@ -39,7 +39,8 @@ true
 `cargo()` and `rustc()` each look up their executable on `PATH`. When a
 lookup fails, the package installs and reuses the Rust version recorded in
 `Artifacts.toml`. On Unix-like platforms, the fallback uses Julia's Artifacts
-system. On Windows, it uses rustup with package-local `RUSTUP_HOME` and
+system. See the [Rust toolchain version history](@ref) for the versions
+recorded in each release. On Windows, it uses rustup with package-local `RUSTUP_HOME` and
 `CARGO_HOME` directories under Julia's scratch space.
 
 ## Windows prerequisites

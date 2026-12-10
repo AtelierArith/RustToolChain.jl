@@ -218,6 +218,22 @@ julia --project=gen gen/generate_Artifacts_toml.jl 1.93.0
 
 The script validates the version format (X.Y.Z) and provides clear error messages for invalid input.
 
+### Release a Rust toolchain update
+
+When a Rust toolchain update PR is ready, ask Codex in this repository:
+
+> Rust の更新 PR #57 のリリース作業を進めて。
+
+Replace `#57` with the PR number. You can also invoke the skill explicitly:
+
+> `$releasing-rusttoolchain` で PR #57 のリリース作業を進めて。
+
+The [release skill](.agents/skills/releasing-rusttoolchain/SKILL.md) merges the
+update PR after the required checks pass, bumps the RustToolChain.jl patch
+version through a separate PR, and requests registration in General by
+posting `@JuliaRegistrator register` on [issue #5](https://github.com/AtelierArith/RustToolChain.jl/issues/5).
+It then verifies that the new version appears in the registry.
+
 ## License
 
 Please refer to the LICENSE file in the repository for license information.

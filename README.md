@@ -1,6 +1,7 @@
 # RustToolChain.jl
 
 [![CI](https://github.com/AtelierArith/RustToolChain.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/AtelierArith/RustToolChain.jl/actions/workflows/CI.yml)
+[![Documentation](https://img.shields.io/badge/docs-dev-blue.svg)](https://atelierarith.github.io/RustToolChain.jl/dev/)
 
 RustToolChain.jl is a Julia package that provides Rust toolchains (especially `cargo`) using Julia's Artifacts system. You can build and run Rust projects directly from Julia without installing Rust on your system.
 
@@ -151,6 +152,17 @@ Windows uses a different installation path. Instead of installing the large Rust
 
 
 ## Development
+
+### Build the documentation
+
+From the repository root, run the following with Julia 1.13 or later:
+
+```sh
+julia --project=docs -e 'using Pkg; Pkg.instantiate()'
+julia --project=docs docs/make.jl
+```
+
+The HTML output is written to `docs/build/`.
 
 ### Project Structure
 

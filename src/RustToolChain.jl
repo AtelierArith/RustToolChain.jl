@@ -212,8 +212,9 @@ end
     cargo()
 
 Get a command object for executing Rust's cargo command.
-First checks if cargo is available in the system PATH.
-If not found, uses the cargo from Julia's Artifacts system.
+Uses the first `cargo` executable on `PATH` when available. Otherwise, it
+installs and uses the package-managed Rust toolchain through Julia's Artifacts
+system on Unix-like platforms or an isolated rustup installation on Windows.
 
 # Returns
 - `Cmd` object (usable with Julia's backtick syntax)
@@ -244,8 +245,9 @@ end
     rustc()
 
 Get a command object for executing Rust's rustc compiler.
-First checks if rustc is available in the system PATH.
-If not found, uses the rustc from Julia's Artifacts system.
+Uses the first `rustc` executable on `PATH` when available. Otherwise, it
+installs and uses the package-managed Rust toolchain through Julia's Artifacts
+system on Unix-like platforms or an isolated rustup installation on Windows.
 
 # Returns
 - `Cmd` object (usable with Julia's backtick syntax)

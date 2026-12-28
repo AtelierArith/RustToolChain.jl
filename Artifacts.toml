@@ -58,142 +58,142 @@ os = "windows"
     url = "https://static.rust-lang.org/dist/rust-1.99.1-i686-pc-windows-msvc.tar.gz"
 [[RustToolChain]]
 arch = "aarch64"
-git-tree-sha1 = "7e35ed131cb12a063cac618fc90782aef2df336b"
+git-tree-sha1 = "e5b692c5be8c0e7d846d833dca5ebea506f11ec8"
 lazy = true
 os = "macos"
 
     [[RustToolChain.download]]
-    sha256 = "260b1c6e421cfb932227fad97cf3a0556c8ab85517aa1ac574e7489487c238f9"
-    size = 309224650
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-aarch64-apple-darwin.tar.gz"
+    sha256 = "14542a187258f8635fb61a0b37efed2df5b02026fe1fa09f35be7e2187c694b4"
+    size = 312965428
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-aarch64-apple-darwin.tar.gz"
 [[RustToolChain]]
 arch = "x86_64"
-git-tree-sha1 = "b0c254a25e083d49943efe7d79cb6350b282b24d"
+git-tree-sha1 = "a092157380208dbd3729fa4654e0602fca7c27de"
 lazy = true
 os = "macos"
 
     [[RustToolChain.download]]
-    sha256 = "ff43997697fd874b04bdf0fc07eeaeb849da8f311a09801a5e40a97080b1585b"
-    size = 235724987
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-apple-darwin.tar.gz"
+    sha256 = "3da994617efc98c3c440257e1791ef0cce94c7eac314d5e6bdadcaa8baa1be49"
+    size = 235919775
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-x86_64-apple-darwin.tar.gz"
 [[RustToolChain]]
 arch = "i686"
-git-tree-sha1 = "fac1f1d7a64a3b67bd72901faada8cd7ee4d3f62"
+git-tree-sha1 = "0fe8451dcb7ef688443b52a55cfc84b61b441b7a"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[RustToolChain.download]]
-    sha256 = "1b27023e907f08ffb6730f2628141afd433322dd53c52f2f2fddfc5681f04e4f"
-    size = 536261169
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-i686-unknown-linux-gnu.tar.gz"
+    sha256 = "7dcf69753647872a5f50cf081f95d6b7c4881824bab8a35d4cf78f892977406b"
+    size = 538858418
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-i686-unknown-linux-gnu.tar.gz"
 [[RustToolChain]]
 arch = "x86_64"
-git-tree-sha1 = "05fe71f131d0451197f394e4a579979b9440e944"
+git-tree-sha1 = "4859bf5434487446947c55000c2eef76beadc55b"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[RustToolChain.download]]
-    sha256 = "0b9af2dbe8d25733adcaac2da452fbe3e43cf4300255102d20d4d1c2e386935d"
-    size = 400381102
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 = "1b475e3379079ae73240afe6dac0bef2c2319a8d999cd5a8f7eea708b59168fd"
+    size = 403540136
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-x86_64-unknown-linux-gnu.tar.gz"
 [[RustToolChain]]
 arch = "aarch64"
-git-tree-sha1 = "9e0ae9d97304336b9fdedeaf590608a61e9cac59"
+git-tree-sha1 = "e3352e4fd110d3dd55fb1cb4e2a3bcb9792c4ca7"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[RustToolChain.download]]
-    sha256 = "f86f656ac30e656a306e3af48b8333fe9e9616454301714358c05a91dfd2754e"
-    size = 348284952
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 = "d0f91aacd377d8f16d4b8eb6bb22e82bba763ac55764bcce113c94c10704e4f7"
+    size = 352111103
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-aarch64-unknown-linux-gnu.tar.gz"
 [[RustToolChain]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "0ac1619c8d0063edeb1e49f4ef79c88d987d4b30"
+git-tree-sha1 = "9712b7798940b54d5b3c1b90b0f455c68f4c4825"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[RustToolChain.download]]
-    sha256 = "ea548e10c11b5086b65f496c8875d2b29fb6265b3ce468be5c3cd2c7f56f852a"
-    size = 455344211
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-arm-unknown-linux-gnueabihf.tar.gz"
+    sha256 = "abd804cb80fa6a0f60e21c92ab13dce29cfb75259e85734ceddbe4627ec45a7d"
+    size = 455293067
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-arm-unknown-linux-gnueabihf.tar.gz"
 [[RustToolChain]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "530818198d017364caddfca8251f9b328b0aaf5c"
+git-tree-sha1 = "ed84fb001358538568fac0d389fe56050f40ed1b"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[RustToolChain.download]]
-    sha256 = "52c9e9c91d055f386cff27fb86880d0954afbc8144d1ab051207dadfbd8b875c"
-    size = 439412549
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-armv7-unknown-linux-gnueabihf.tar.gz"
+    sha256 = "17a8890beaf1168b48b8c64d6957d93723cfe7ed434a6f80649bc8842efa0be4"
+    size = 439301534
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-armv7-unknown-linux-gnueabihf.tar.gz"
 [[RustToolChain]]
 arch = "powerpc64le"
-git-tree-sha1 = "2b09199ea1f7271e19acef296a3517b4510e53ab"
+git-tree-sha1 = "85fe068d872b4700a66542e016fa41badf5e333e"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[RustToolChain.download]]
-    sha256 = "3622e07b266351bb7116146d5939473d2cddb04dbc25c25a63798cf841df9139"
-    size = 536718930
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-powerpc64le-unknown-linux-gnu.tar.gz"
+    sha256 = "2e3436acb6933d9c0118f4a481da21f5dc16d36c9f470e9ea589ee8497357247"
+    size = 536603402
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-powerpc64le-unknown-linux-gnu.tar.gz"
 [[RustToolChain]]
 arch = "riscv64"
-git-tree-sha1 = "cba574a58b851bf566efee883cb6cff19238e691"
+git-tree-sha1 = "24d013658619ded27f19f211f95dbf42bef34598"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[RustToolChain.download]]
-    sha256 = "2cd24bfa2d1c5b7f608576131c343bcffa7abce1831d8ce426076501f3df62f1"
-    size = 466036855
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-riscv64gc-unknown-linux-gnu.tar.gz"
+    sha256 = "9099d93e2fb6d7f75e5291da1fce517642a3758f4031006e680d0f99566843e7"
+    size = 466006711
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-riscv64gc-unknown-linux-gnu.tar.gz"
 [[RustToolChain]]
 arch = "x86_64"
-git-tree-sha1 = "4acd30c640ab19c9181a534ba997b6d195e58a4d"
+git-tree-sha1 = "ce0f48af5db376b35ae441ab9bdf116ca8d4584f"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[RustToolChain.download]]
-    sha256 = "6eaa7d05e600627ee1e8aadb219cd5ce05340a20ad2b94ebf0b2a8f6a92e6090"
-    size = 571991595
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-unknown-linux-musl.tar.gz"
+    sha256 = "f3889f6e1df55553e80811b6fafbc46f0d6ef60be637aca0ba787b63199353d4"
+    size = 574451828
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-x86_64-unknown-linux-musl.tar.gz"
 [[RustToolChain]]
 arch = "aarch64"
-git-tree-sha1 = "aae81de6e89e7a398ba610ca52bf20b9b67e39a8"
+git-tree-sha1 = "d7f92589945e27dd3c8afaf64c161ddcfaed253b"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[RustToolChain.download]]
-    sha256 = "7eb70befcbc1d16043f2739980fd11e7f374283f3040e151bbfdb7d8e3ce1091"
-    size = 475283050
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-aarch64-unknown-linux-musl.tar.gz"
+    sha256 = "22533e9584814eb24338a04460ed158b228492e0c805e6b2a5103ca444341353"
+    size = 475767054
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-aarch64-unknown-linux-musl.tar.gz"
 [[RustToolChain]]
 arch = "x86_64"
-git-tree-sha1 = "528167557356ad542187a8fecaa30a45357bff6e"
+git-tree-sha1 = "f14a5a2c5abb4ad0e2724fd08a9f6c9444c97432"
 lazy = true
 os = "freebsd"
 
     [[RustToolChain.download]]
-    sha256 = "64b4de8f44117ec23a15bb1760d4e50d6cb26dbe4d99d61d3315a268e8da8718"
-    size = 407203415
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-unknown-freebsd.tar.gz"
+    sha256 = "9bae5c0ca18e5d5c8e830e17baa646d0d3fefd6a4773a53096d526a29ee5a50d"
+    size = 407213821
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-x86_64-unknown-freebsd.tar.gz"
 [[RustToolChain]]
 arch = "x86_64"
-git-tree-sha1 = "98f69402fc655e26d995507f56c6f959fee59bb5"
+git-tree-sha1 = "6796ac41591e1412f66495c98e01dfb43cba63a0"
 lazy = true
 os = "windows"
 
     [[RustToolChain.download]]
-    sha256 = "2be1ade78ae86ea4903d6b1cc6171f093a62558092af2eff63391a15865e9928"
-    size = 424187200
-    url = "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-pc-windows-msvc.tar.gz"
+    sha256 = "34132ee439c589b31bfd8e6b8c28e103d56ae40821655583f97dc8765914bb63"
+    size = 427939081
+    url = "https://static.rust-lang.org/dist/rust-1.101.0-x86_64-pc-windows-msvc.tar.gz"
